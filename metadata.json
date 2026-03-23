@@ -1,0 +1,7 @@
+{
+  "name": "FIND MY LOC - Minimal Scout Hub",
+  "description": "Premium location scouting platform with Reels showcase and AI-driven insights for production professionals in Thailand.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
